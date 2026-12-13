@@ -58,7 +58,7 @@ export default function Navbar() {
         {/* TOP LET'S WORK */}
         <a
           href="https://discord.gg/yDw579XQB"
-          className="btn btn-outline navbar__cta "
+          className="btn btn-outline navbar__cta   "
           data-cursor="hover"
           target="_blank"
           rel="noopener noreferrer"
