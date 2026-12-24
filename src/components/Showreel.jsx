@@ -123,7 +123,7 @@ const handleMouseLeave = () => {
           <video
             ref={videoRef}
             className="showreel__video"
-            src={showreel.video}
+            src={`https://player.vimeo.com/video/${showreel.videoId}?autopause=0&title=0&byline=0&portrait=0`}
             poster={showreel.poster}
             muted={muted}
             playsInline
